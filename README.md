@@ -23,7 +23,7 @@
 
 ### Product Demo Video
 
-https://www.veed.io/view/fbb79d08-a78b-4211-b842-bae631f0b559?panel=share&source=landingPage
+https://www.veed.io/view/82895f55-bad9-4b66-ac4f-264ee384e4b6?panel=share&source=landingPage
 > *Watch the bouquet take shape as you choose flowers, personalize the card, and share an interactive reveal with a keepsake to save.*
 ---
 ---
