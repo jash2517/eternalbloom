@@ -18,8 +18,9 @@ export function BotanicalFlower({
     <Image
       src={flower.image}
       alt={flower.imageAlt}
-      width={443}
-      height={443}
+      width={800}
+      height={1200}
+      decoding="async"
       sizes={sizes}
       priority={priority}
       className={`botanical-flower ${className}`}

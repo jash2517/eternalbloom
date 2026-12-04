@@ -1,11 +1,16 @@
-export type FlowerPosition = { x: number; y: number; rotation: number; depth: number };
+export type FlowerPosition = {
+  x: number;
+  y: number;
+  rotation: number;
+  depth: number;
+};
 
-function seededUnit(seed: number, index: number, salt: number): number {
+export function seededUnit(seed: number, index: number, salt: number): number {
   const value = Math.sin(seed * 12.9898 + index * 78.233 + salt * 37.719) * 43758.5453;
   return value - Math.floor(value);
 }
 
-/** A broad fan keeps individual flower heads visible across the preview. */
+/** Percent coordinates in the shared 1000 × 900 bouquet scene. */
 export function flowerPosition(
   index: number,
   total: number,
@@ -13,25 +18,23 @@ export function flowerPosition(
   greenerySeed = 17,
 ): FlowerPosition {
   if (total <= 1) {
-    return { x: 50, y: 44, rotation: 0, depth: 30 };
+    return { x: 50, y: 43, rotation: 0, depth: 30 };
   }
 
   const progress = index / (total - 1);
-  const fanAngle = (progress - 0.5) * 2;
-  const spread = Math.min(46, 34 + total * 0.42);
+  const fan = (progress - 0.5) * 2;
   const arrangementJitter = seededUnit(arrangementSeed, index, 1) * 2 - 1;
-  const foliageJitterX = seededUnit(greenerySeed, index, 2) * 2 - 1;
-  const foliageJitterY = seededUnit(greenerySeed, index, 3) * 2 - 1;
-  const foliageRotation = seededUnit(greenerySeed, index, 4) * 2 - 1;
-  const arch = Math.sin(progress * Math.PI);
+  const greeneryJitter = seededUnit(greenerySeed, index, 2) * 2 - 1;
+  const rotation = fan * 40 + arrangementJitter * 5 + greeneryJitter * 3;
+  const radians = rotation * Math.PI / 180;
+  const front = Math.abs(fan) < 0.42;
+  const reach = 215 + seededUnit(arrangementSeed, index, 3) * 48;
 
   return {
-    x: Math.max(
-      25,
-      Math.min(75, 50 + fanAngle * spread * 0.5 + arrangementJitter * 1.4 + foliageJitterX * 2),
-    ),
-    y: 46 - arch * 5 + arrangementJitter * 1.2 + foliageJitterY * 2,
-    rotation: fanAngle * 27 + arrangementJitter * 4 + foliageRotation * 7,
-    depth: 20 + Math.round(arch * 10) + Math.floor(seededUnit(greenerySeed, index, 5) * 5),
+    // A common gathering point keeps the stems inside the paper cone.
+    x: (500 + Math.sin(radians) * reach + greeneryJitter * 12) / 10,
+    y: (625 - Math.cos(radians) * reach + (front ? 20 : 0)) / 9,
+    rotation,
+    depth: front ? 30 : Math.abs(fan) < 0.78 ? 20 : 10,
   };
 }

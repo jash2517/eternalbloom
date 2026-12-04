@@ -3,7 +3,7 @@
 import { useMemo, useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { motion } from 'framer-motion';
+import { motion, useReducedMotion } from 'framer-motion';
 import { ArrowDown, ArrowRight, Flower2 } from 'lucide-react';
 import { BouquetArt } from '@/components/bouquet-art';
 import { ActionButton } from '@/components/ui/action-button';
@@ -17,6 +17,7 @@ type OpenExperienceProps = {
 };
 
 export function OpenExperience({ payload }: OpenExperienceProps) {
+  const reducedMotion = useReducedMotion();
   const [isUnwrapped, setIsUnwrapped] = useState(false);
   const [inspectedFlower, setInspectedFlower] = useState<Flower | null>(null);
   const [isPreparingPoster, setIsPreparingPoster] = useState(false);
@@ -80,7 +81,7 @@ export function OpenExperience({ payload }: OpenExperienceProps) {
           key={isUnwrapped ? 'opened-title' : 'sealed-title'}
           initial={{ opacity: 0, y: 9 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.4 }}
+          transition={{ duration: reducedMotion ? 0 : 0.4 }}
         >
           {isUnwrapped ? 'Flowers that keep on blooming.' : 'Someone sent you flowers.'}
         </motion.h1>
@@ -117,7 +118,7 @@ export function OpenExperience({ payload }: OpenExperienceProps) {
             className={`recipient-note-card ${payload.card.theme}`}
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.25, duration: 0.45 }}
+            transition={{ delay: reducedMotion ? 0 : 0.25, duration: reducedMotion ? 0 : 0.45 }}
           >
             <LetterCopy
               recipient={payload.card.recipient}
@@ -147,6 +148,7 @@ export function OpenExperience({ payload }: OpenExperienceProps) {
           role="status"
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: reducedMotion ? 0 : 0.2 }}
         >
           <button
             type="button"

@@ -16,10 +16,10 @@ type CardComposerProps = {
 };
 
 const themeNames: Record<CardTheme, string> = {
-  elegant: 'Cloud white',
-  vintage: 'Market paper',
-  midnight: 'Evening blue',
-  botanical: 'Garden print',
+  elegant: 'Elegant',
+  vintage: 'Vintage',
+  midnight: 'Midnight',
+  botanical: 'Botanical',
 };
 
 export function CardComposer({
@@ -81,6 +81,7 @@ export function CardComposer({
 
           <label className="visually-hidden" htmlFor="card-message">Your message</label>
           <textarea
+            data-lenis-prevent
             id="card-message"
             name="message"
             value={message}

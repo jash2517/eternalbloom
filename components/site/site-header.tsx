@@ -1,6 +1,5 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { ArrowRight } from 'lucide-react';
 
 export function SiteHeader() {
   return (
@@ -21,9 +20,6 @@ export function SiteHeader() {
         <a href="#studio">Arrange</a>
         <a href="#flowers">Flowers</a>
         <a href="#how-it-works">How it works</a>
-        <a className="navigation-cta" href="#studio">
-          Start creating <ArrowRight size={15} aria-hidden="true" />
-        </a>
       </nav>
 
       <a className="mobile-navigation-cta" href="#studio">Create</a>

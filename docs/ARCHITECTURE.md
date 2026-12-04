@@ -117,3 +117,9 @@ The picker derives both count badges and selected-variety chips from the same fl
 - No link revocation or content update after a link is shared.
 - The Open Graph image contains generic arrangement context; personal note text remains on the recipient page only.
 - Google Fonts are loaded from the stylesheet import with system fallbacks, so offline environments use the fallback fonts.
+
+## Gallery rendering update (2026-12-04)
+
+`components/site/smooth-scroll.tsx` owns Lenis 1.3 with lerp 0.09, wheel multiplier 0.9, native touch and live media preference teardown. `scroll-input.ts` cancels stale momentum before accepting a reversed wheel delta and excludes native/nested interactions. CSS smooth scrolling is disabled. `lib/bouquet-scene.ts` supplies normalized geometry, canonical stem ordering, depth styles, wrap filters and paper clipping to both DOM and canvas. `renderKeepsake` renders before download. Both seeds and the legacy greenery default remain intact.
+
+Development preview uses `.next-dev`; production builds use `.next`. Both are ignored. Next font optimization is disabled to keep builds independent of Google Fonts availability; stylesheet font loading retains fallbacks. Strict TypeScript remains enabled.

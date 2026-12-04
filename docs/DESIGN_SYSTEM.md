@@ -115,3 +115,7 @@ Do not use amber-red for small text on white unless the darker token is used. Ke
 - Maintain strong text contrast, especially for muted copy and amber-red labels.
 - Do not rely on color alone for selected or disabled states.
 - Verify mobile overflow and minimum interactive target sizes at 320–390 px widths.
+
+## Approved gallery revision (2026-12-04)
+
+The selected visual target is `design/approved-hero.png`: centered editorial headline, warm cotton surface #F8F6F1, espresso text, Cormorant Garamond and Inter, and a wide bouquet beneath the primary action. This supersedes the sky-market typography, hero, and motion guidance above. Eight individual 800x1200 transparent botanical renders now supply the guide, studio and export. The hero uses `gallery-bouquet.webp`. Paper layering uses registered crops of the existing artwork. Desktop recipient tilt is bounded; reduced-motion and coarse-pointer modes remain native and still.

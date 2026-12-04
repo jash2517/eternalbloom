@@ -29,12 +29,12 @@ export type Flower = {
 export const flowers: Flower[] = [
   {
     id: 'rose',
-    name: 'Garden rose',
+    name: 'Rose',
     meaning: 'Affection & devotion',
     description: 'A classic bloom that has long stood for admiration and care.',
     categories: ['Everyday', 'Celebration', 'Appreciation'],
     image: '/images/flowers/rose.webp',
-    imageAlt: 'Watercolour illustration of a coral garden rose with leaves',
+    imageAlt: 'Studio botanical rendering of a coral garden rose with leaves',
   },
   {
     id: 'peony',
@@ -43,7 +43,7 @@ export const flowers: Flower[] = [
     description: 'A full, layered flower associated with welcome and abundance.',
     categories: ['Celebration', 'Appreciation'],
     image: '/images/flowers/peony.webp',
-    imageAlt: 'Watercolour illustration of a soft pink peony',
+    imageAlt: 'Studio botanical rendering of a soft pink peony',
   },
   {
     id: 'tulip',
@@ -52,7 +52,7 @@ export const flowers: Flower[] = [
     description: 'A spring favourite that marks a change of season or a new start.',
     categories: ['Everyday', 'New beginnings', 'Celebration'],
     image: '/images/flowers/tulip.webp',
-    imageAlt: 'Watercolour illustration of a warm coral tulip with leaves',
+    imageAlt: 'Studio botanical rendering of a warm coral tulip with leaves',
   },
   {
     id: 'daisy',
@@ -61,7 +61,7 @@ export const flowers: Flower[] = [
     description: 'A bright, open bloom that brings an easy, sunny note.',
     categories: ['Everyday', 'Appreciation'],
     image: '/images/flowers/daisy.webp',
-    imageAlt: 'Watercolour illustration of a white daisy with a golden centre',
+    imageAlt: 'Studio botanical rendering of a white daisy with a golden centre',
   },
   {
     id: 'lily',
@@ -70,7 +70,7 @@ export const flowers: Flower[] = [
     description: 'An elegant flower connected with quiet, considered moments.',
     categories: ['New beginnings', 'Peaceful moments'],
     image: '/images/flowers/lily.webp',
-    imageAlt: 'Watercolour illustration of a pale lily with a leafy stem',
+    imageAlt: 'Studio botanical rendering of a pale lily with a leafy stem',
   },
   {
     id: 'orchid',
@@ -79,7 +79,7 @@ export const flowers: Flower[] = [
     description: 'A sculptural bloom often chosen for its unusual form and detail.',
     categories: ['Everyday', 'Celebration', 'Appreciation'],
     image: '/images/flowers/orchid.webp',
-    imageAlt: 'Watercolour illustration of a pale blue and coral orchid',
+    imageAlt: 'Studio botanical rendering of an ivory-blush orchid',
   },
   {
     id: 'camellia',
@@ -88,7 +88,7 @@ export const flowers: Flower[] = [
     description: 'A winter-flowering favourite with layered petals and glossy leaves.',
     categories: ['Everyday', 'Appreciation', 'Peaceful moments'],
     image: '/images/flowers/camellia.webp',
-    imageAlt: 'Watercolour illustration of a coral camellia with green leaves',
+    imageAlt: 'Studio botanical rendering of a coral camellia with green leaves',
   },
   {
     id: 'lotus',
@@ -97,7 +97,7 @@ export const flowers: Flower[] = [
     description: 'A water flower that rises above the surface into a composed form.',
     categories: ['New beginnings', 'Peaceful moments'],
     image: '/images/flowers/lotus.webp',
-    imageAlt: 'Watercolour illustration of a pink lotus with a round leaf',
+    imageAlt: 'Studio botanical rendering of a pink lotus with a round leaf',
   },
 ];
 

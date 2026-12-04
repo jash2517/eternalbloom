@@ -15,10 +15,10 @@ const steps = [
     number: '02',
     title: 'Build your arrangement',
     description: 'Set the stem count, choose a wrap, and add a note in your own words.',
-    image: '/images/decorative/arrangement-step.png',
+    image: '/images/decorative/gallery-bouquet.webp',
     imageClass: 'step-arrangement-art',
-    imageWidth: 1792,
-    imageHeight: 896,
+    imageWidth: 1536,
+    imageHeight: 1024,
   },
   {
     number: '03',

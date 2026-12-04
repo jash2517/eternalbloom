@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -18,8 +18,8 @@
   --ink-muted: #536879;
   --paper-line: #d7e2e7;
   --leaf: #647c63;
-  --font-heading: 'Fredoka', 'Trebuchet MS', sans-serif;
-  --font-body: 'Nunito', 'Arial Rounded MT Bold', Arial, sans-serif;
+  --font-heading: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Inter', Arial, sans-serif;
 }
 
 * {
@@ -27,7 +27,7 @@
 }
 
 html {
-  scroll-behavior: smooth;
+  scroll-behavior: auto;
   scroll-padding-top: 92px;
   background: var(--cloud-white);
 }
@@ -3058,3 +3058,26 @@ h4 {
     object-fit: contain;
   }
 }
+
+/* Approved centered gallery direction. */
+:root{--cloud-white:#f8f6f1;--cloud-blue:#f0ede6;--sky-blue:#e9e3d8;--sky-blue-deep:#8b7a67;--sky-line:#d8d0c4;--navy:#2c2925;--navy-soft:#544b43;--ink-muted:#655d54;--paper-line:#d8d0c4}
+html.lenis,html.lenis body{height:auto}
+.site-header{position:relative;height:80px}.brand-name,.recipient-brand{color:var(--navy);font-weight:500}.brand-mark{display:none}.primary-navigation{font-weight:400}
+.landing-hero{height:auto;min-height:0;display:flex;flex-direction:column;background:transparent;overflow:visible}
+.hero-content{width:100%;max-width:1100px;margin:26px auto 0;text-align:center;padding:0 20px}
+.hero-content h1{max-width:none;margin:0 0 26px;color:var(--navy);font-size:clamp(54px,8vw,116px);line-height:.95;font-weight:500;letter-spacing:-.045em}
+.hero-content h1 span{display:block;white-space:normal}.hero-content h1 em{font-weight:500}
+.hero-description{max-width:650px;margin:0 auto 26px;font-size:18px;font-weight:400;line-height:1.6}
+.hero-primary-action{background:#492b1c;border-radius:6px;font-weight:500;min-height:52px}
+.hero-bouquet{width:min(1180px,96%);margin:-8px auto 0}.landing-hero-image{position:static;width:100%;height:auto;object-fit:contain}
+.flower-library-section{display:block;background:transparent;max-width:1320px;margin:auto;padding:40px 40px 80px;border-top:1px solid var(--paper-line)}
+.library-intro{position:static;max-width:none}.library-heading-row{display:flex;justify-content:space-between;align-items:center;gap:24px}.library-intro h2{font-size:clamp(36px,4vw,56px);font-weight:500}.flower-search{border-color:var(--paper-line);background:transparent;margin:24px 0 36px}
+.flower-library-list{gap:36px 24px}.flower-library-item{padding:0;border:0;background:transparent;text-align:center}.library-flower-image{height:270px;background:transparent;overflow:visible}.library-flower-image img{width:100%;height:100%;object-fit:contain}.library-flower-copy h3{font-size:34px;font-weight:500}.library-flower-copy>span{font-size:14px;font-weight:400;color:var(--navy);min-height:0}.library-flower-copy p{font-size:12px;margin:10px auto 0;max-width:230px;line-height:1.6}
+.how-section{border-top:1px solid var(--paper-line);background:#f0ede6}.section-heading h2,.studio-section-header h2{font-weight:500}.section-heading h2 span,.studio-section-header h2 span{color:inherit;font-style:italic}.how-step-art{background:transparent}
+.studio-editor{padding:24px;background:rgba(255,255,255,.42);backdrop-filter:blur(16px);border:1px solid rgba(28,25,23,.08);border-radius:8px}.studio-layout{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:32px}.arrangement-preview{background:transparent}.preview-canvas,.preview-canvas.wrap-warm,.preview-canvas.wrap-blue,.preview-canvas.wrap-night{background:#efebe3;border-color:var(--paper-line)}
+.flower-picker-row,.flower-picker-row.is-selected{background:transparent;border-color:var(--paper-line)}.quantity-control button{min-height:44px;min-width:44px}.category-filter button{min-height:44px}.preview-tools button{min-height:44px}
+.stationery-card,.recipient-note-card,.delivery-letter{background:#f8f6f1;color:#2c2925;box-shadow:0 2px 3px #23191409,0 14px 28px #2319140d}.stationery-card.vintage,.recipient-note-card.vintage,.delivery-letter.vintage{background:#f1e6d4;color:#403128}.stationery-card.midnight,.recipient-note-card.midnight,.delivery-letter.midnight{background:#202d3d;color:#f8f6f1}.stationery-card.botanical,.recipient-note-card.botanical,.delivery-letter.botanical{background:#eef1e7;color:#293d32}
+.share-dialog{max-height:calc(100dvh - 40px);overflow:auto;overscroll-behavior:contain}.recipient-page{background:#f8f6f1}.site-footer{background:#f0ede6}.button:hover{transform:none}
+@media(max-width:800px){.studio-layout{grid-template-columns:1fr}.arrangement-preview{order:-1}.flower-library-list{grid-template-columns:repeat(2,minmax(0,1fr))}.library-heading-row{align-items:start;flex-direction:column;gap:8px}.hero-content{margin-top:32px}.hero-bouquet{width:100%}.library-flower-image{height:230px}}
+@media(max-width:600px){.site-header{height:70px;padding:0 20px}.hero-content h1{font-size:clamp(42px,10.7vw,64px)}.hero-description{font-size:15px;max-width:310px}.hero-content{padding:0 14px}.hero-bouquet{margin-top:12px}.flower-library-section{padding:32px 20px 48px}.library-flower-image{height:200px}.library-flower-copy h3{font-size:28px}.library-flower-copy>span{font-size:12px}.studio-editor{padding:16px}.library-flower-copy p{font-size:11px}}
+@media(min-width:801px){.flower-library-list{grid-template-columns:repeat(4,minmax(0,1fr))}.hero-content h1{font-size:clamp(76px,9.5vw,120px)}}

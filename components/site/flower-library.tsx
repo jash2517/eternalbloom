@@ -22,9 +22,12 @@ export function FlowerLibrary() {
   return (
     <section className="flower-library-section" id="flowers" aria-labelledby="flowers-title">
       <div className="library-intro">
-        <span className="eyebrow">THE LANGUAGE OF FLOWERS</span>
-        <h2 id="flowers-title">Meet the <span>flowers</span></h2>
-        <p>Explore the blooms in the collection and the ideas they have carried over time.</p>
+        <div className="library-heading-row">
+          <h2 id="flowers-title">Eight flowers. Many meanings.</h2>
+          <a className="text-link" href="#studio">
+            Find your flowers <ArrowRight size={16} aria-hidden="true" />
+          </a>
+        </div>
         <label className="flower-search">
           <Search size={16} aria-hidden="true" />
           <span className="visually-hidden">Search flower names and meanings</span>
@@ -34,20 +37,17 @@ export function FlowerLibrary() {
             placeholder="Search flowers or meanings"
           />
         </label>
-        <a className="text-link" href="#studio">
-          Browse the flower library <ArrowRight size={16} aria-hidden="true" />
-        </a>
       </div>
 
       <div className="flower-library-list" aria-live="polite">
         {visibleFlowers.map((flower) => (
           <article className="flower-library-item" key={flower.id}>
             <div className="library-flower-image">
-              <BotanicalFlower flower={flower} sizes="(max-width: 700px) 130px, 180px" />
+              <BotanicalFlower flower={flower} sizes="(max-width: 600px) 42vw, 240px" />
             </div>
             <div className="library-flower-copy">
-              <span>{flower.meaning}</span>
               <h3>{flower.name}</h3>
+              <span>{flower.meaning}</span>
               <p>{flower.description}</p>
             </div>
           </article>

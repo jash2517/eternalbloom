@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from 'react';
 import Image from 'next/image';
-import { AnimatePresence, motion } from 'framer-motion';
+import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { ArrowLeft, ArrowRight, Check, Leaf, RotateCcw, Shuffle } from 'lucide-react';
 import { BouquetArt } from '@/components/bouquet-art';
 import { ActionButton } from '@/components/ui/action-button';
@@ -21,6 +21,7 @@ const stepNames = ['Flowers', 'Card', 'Share'] as const;
 const makeRandomSeed = () => Math.floor(Math.random() * 2_000_000_000);
 
 export function Studio() {
+  const reducedMotion = useReducedMotion();
   const [flowerCounts, setFlowerCounts] = useState<Record<string, number>>(createEmptySelection);
   const [wrapping, setWrapping] = useState<Wrapping>('silk');
   const [cardTheme, setCardTheme] = useState<CardTheme>('elegant');
@@ -187,7 +188,7 @@ export function Studio() {
               initial={{ opacity: 0, y: 8 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -6 }}
-              transition={{ duration: 0.22 }}
+              transition={{ duration: reducedMotion ? 0 : 0.22 }}
             >
               {step === 1 && (
                 <>

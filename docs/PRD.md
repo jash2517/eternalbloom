@@ -147,3 +147,7 @@ Meanings are guidance, not prescriptive labels. The catalog uses the generated f
 - The keepsake is 1080 by 1920 PNG with legible copy and the actual flower assets.
 - The site is usable at 320, 390, 768, 1024, and 1440 CSS pixel widths.
 - Marketing copy remains warm but generalized and does not make one occasion or relationship type the sole product use.
+
+## Approved presentation revision (2026-12-04)
+
+The gallery hero and lifelike studio-rendered flower assets replace the illustrated market presentation. Existing creation, meanings, wrapping, stationery, URL sharing and recipient flows remain in scope. Desktop wheel input uses momentum interpolation with immediate reversal; coarse-pointer touch and reduced-motion scrolling stay native. Browser visual and interaction validation is required before accepting the presentation revision as complete.

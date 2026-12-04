@@ -8,7 +8,7 @@ import { Studio } from '@/components/studio/studio';
 
 export const metadata: Metadata = {
   title: 'EternalBloom — flowers that keep on blooming',
-  description: 'Make an illustrated digital flower arrangement, add a note, and share it with someone anywhere.',
+  description: 'Make a botanical digital flower arrangement, add a note, and share it with someone anywhere.',
 };
 
 export default function HomePage() {
@@ -16,8 +16,8 @@ export default function HomePage() {
     <main className="home-page">
       <SiteHeader />
       <LandingHero />
-      <HowItWorks />
       <FlowerLibrary />
+      <HowItWorks />
       <Studio />
       <SiteFooter />
     </main>
