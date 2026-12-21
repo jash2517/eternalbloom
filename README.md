@@ -14,7 +14,9 @@
 ## Preview
 
 <div align="center">
-  <img src="public/images/decorative/flower-market-hero.webp" alt="EternalBloom flower market and illustrated bouquet" width="720" />
+  <img width="1920" height="1080" alt="eternalbloom" src="https://github.com/user-attachments/assets/dc077917-126b-4817-9772-5f339f76b8dc" />
+
+  <!-- <img src="public/images/decorative/flower-market-hero.webp" alt="EternalBloom flower market and illustrated bouquet" width="720" /> -->
   <a href="https://eternalbloom-nu.vercel.app/" target="_blank"><strong>🌐 View Live Deployment: https://eternalbloom-nu.vercel.app/</strong></a>
 </div>
 
@@ -23,7 +25,12 @@
 
 ### Product Demo Video
 
-https://www.veed.io/view/82895f55-bad9-4b66-ac4f-264ee384e4b6?panel=share&source=landingPage
+
+
+https://github.com/user-attachments/assets/8ebc1dbe-ae45-44d5-92bf-67d8d9493124
+
+
+<!-- https://www.veed.io/view/82895f55-bad9-4b66-ac4f-264ee384e4b6?panel=share&source=landingPage -->
 > *Watch the bouquet take shape as you choose flowers, personalize the card, and share an interactive reveal with a keepsake to save.*
 ---
 ---
